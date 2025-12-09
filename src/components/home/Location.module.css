@@ -1,0 +1,56 @@
+.section {
+    padding: 5rem 0;
+    background-color: var(--background);
+    border-top: 1px solid #222;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.info h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.subhead {
+    font-size: 1.2rem;
+    color: var(--accent);
+    margin-bottom: 2rem;
+}
+
+.detailItem {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.icon {
+    color: var(--accent);
+    min-width: 24px;
+}
+
+.detailItem p {
+    margin: 0;
+    color: var(--secondary);
+}
+
+.detailItem strong {
+    color: var(--foreground);
+}
+
+.mapContainer {
+    border: 1px solid #333;
+    border-radius: 4px;
+    overflow: hidden;
+    height: 400px;
+}
+
+@media (min-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}

@@ -1,0 +1,127 @@
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #1a1a1a;
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid #333;
+}
+
+.stepTitle {
+    font-family: var(--font-heading);
+    color: var(--accent);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.optionBtn {
+    background-color: #222;
+    border: 1px solid #333;
+    padding: 1rem;
+    text-align: left;
+    color: var(--foreground);
+    cursor: pointer;
+    transition: all 0.2s;
+    border-radius: 4px;
+}
+
+.optionBtn:hover {
+    border-color: var(--accent);
+    background-color: #2a2a2a;
+}
+
+.optionBtn.selected {
+    background-color: var(--accent);
+    color: #000;
+    border-color: var(--accent);
+    font-weight: bold;
+}
+
+.formGroup {
+    margin-bottom: 1.5rem;
+}
+
+.label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #ccc;
+}
+
+.input {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: #222;
+    border: 1px solid #333;
+    color: var(--foreground);
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.input:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2rem;
+}
+
+.backBtn {
+    background: none;
+    border: 1px solid #444;
+    color: #ccc;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+}
+
+.nextBtn {
+    background-color: var(--accent);
+    border: none;
+    padding: 0.5rem 2rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.calendarGrid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.dayBtn {
+    padding: 0.5rem;
+    background: #222;
+    border: 1px solid #333;
+    color: #fff;
+    cursor: pointer;
+    text-align: center;
+}
+
+.dayBtn:hover:not(:disabled) {
+    border-color: var(--accent);
+}
+
+.dayBtn.selected {
+    background-color: var(--accent);
+    color: #000;
+}
+
+.dayBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.timeGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+}

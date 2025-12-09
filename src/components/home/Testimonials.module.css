@@ -1,0 +1,75 @@
+.section {
+    background-color: #111;
+    padding: 5rem 0;
+    text-align: center;
+}
+
+.heading {
+    margin-bottom: 3rem;
+}
+
+.heading h2 {
+    font-size: 2.5rem;
+    color: var(--foreground);
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    font-family: var(--font-heading);
+    color: var(--accent);
+    font-size: 1.2rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+.card {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    padding: 2rem;
+    text-align: left;
+    border-radius: 4px;
+}
+
+.stars {
+    color: var(--accent);
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.text {
+    font-style: italic;
+    color: #ccc;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+.author {
+    color: var(--foreground);
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.source {
+    color: #666;
+    font-size: 0.8rem;
+    margin-left: 0.5rem;
+}
+
+@media (min-width: 768px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}

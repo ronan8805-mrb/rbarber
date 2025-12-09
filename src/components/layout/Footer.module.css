@@ -1,0 +1,66 @@
+.footer {
+    background-color: #050505;
+    border-top: 1px solid #222;
+    padding: 4rem 0 2rem;
+    margin-top: auto;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+.column h3 {
+    color: var(--accent);
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.column p {
+    color: var(--secondary);
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.contactLink {
+    display: block;
+    color: var(--secondary);
+    margin-bottom: 0.5rem;
+    text-decoration: none;
+}
+
+.contactLink:hover {
+    color: var(--foreground);
+    text-decoration: underline;
+}
+
+.socials {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.socialLink {
+    color: var(--foreground);
+    transition: color 0.2s;
+}
+
+.socialLink:hover {
+    color: var(--accent);
+}
+
+.bottom {
+    border-top: 1px solid #222;
+    padding-top: 2rem;
+    text-align: center;
+    color: #666;
+    font-size: 0.85rem;
+}
+
+@media (min-width: 768px) {
+    .grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
